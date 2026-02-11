@@ -1,0 +1,5 @@
+name: chat-with-notes
+channels:
+  - defaults
+dependencies:
+  - python=3.11
